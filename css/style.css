@@ -3,7 +3,8 @@ body {
   line-height: 1.7;
   color: gray;
   font-weight: 300;
-  font-size: 1.1rem; }
+  font-size: 1.1rem;
+  overflow-x: hidden; }
 
 ::-moz-selection {
   background: #000;
@@ -733,6 +734,15 @@ h1, h2, h3, h4, h5,
 .hero-actions .btn {
   min-width: 150px; }
 
+@media (min-width: 1200px) {
+  .site-navbar .site-navigation .site-menu:not(.site-menu-dark) > li > a,
+  .sticky-wrapper.is-sticky .site-navbar .site-menu:not(.site-menu-dark) > li > a {
+    padding-left: 12px !important;
+    padding-right: 12px !important; }
+  .sticky-wrapper .site-navbar .site-menu:not(.site-menu-dark) > li > a.active:after {
+    left: 12px;
+    right: 12px; } }
+
 .photography-note {
   color: #666; }
 
@@ -793,6 +803,205 @@ h1, h2, h3, h4, h5,
 
 .contact-card a {
   font-weight: 700; }
+
+.experience-entry {
+  padding-top: 1.25rem;
+  border-top: 2px solid #edf0f5; }
+  .experience-entry h3 {
+    margin-bottom: .35rem;
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 700; }
+  .experience-entry h5 {
+    margin-bottom: .35rem;
+    color: #444;
+    font-size: 1rem;
+    font-weight: 700; }
+  .experience-entry h6 {
+    margin-bottom: 1rem;
+    color: #777;
+    font-size: .85rem;
+    font-weight: 700; }
+
+.credential-section {
+  background: linear-gradient(180deg, #f7faff 0%, #f4f6f8 100%); }
+
+.library-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: transform .2s ease, box-shadow .2s ease; }
+  .library-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); }
+  .library-card h3 {
+    margin: .3rem 0 0;
+    color: #000;
+    font-size: 1.55rem;
+    font-weight: 700; }
+  .library-card p {
+    margin: 1.25rem 0; }
+
+.library-card-featured {
+  border-top: 4px solid #007bff; }
+
+.library-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem; }
+
+.library-eyebrow {
+  color: #007bff;
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: .08rem;
+  text-transform: uppercase; }
+
+.library-runtime {
+  flex: 0 0 auto;
+  padding: .3rem .65rem;
+  border-radius: 999px;
+  background: #eef6ff;
+  color: #0069d9;
+  font-size: .72rem;
+  font-weight: 900; }
+
+.library-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1.25rem; }
+  .library-highlights span {
+    padding: .3rem .6rem;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+    color: #555;
+    font-size: .78rem;
+    font-weight: 700; }
+
+.library-install {
+  margin-bottom: 1.25rem;
+  padding: .75rem 1rem;
+  border-radius: 6px;
+  background: #f5f5f5;
+  line-height: 1.45; }
+  .library-install span {
+    display: block;
+    margin-bottom: .15rem;
+    color: #777;
+    font-size: .68rem;
+    font-weight: 900;
+    letter-spacing: .08rem;
+    text-transform: uppercase; }
+.library-install code {
+    color: #222;
+    font-size: .82rem;
+    overflow-wrap: anywhere; }
+  .library-install pre {
+    margin: 0;
+    overflow-x: auto;
+    white-space: pre; }
+
+.certification-card {
+  display: block;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dfe6ee;
+  border-top: 4px solid #4285f4;
+  border-radius: 12px;
+  color: inherit;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: transform .2s ease, box-shadow .2s ease; }
+  .certification-card:hover,
+  .certification-card:focus {
+    color: inherit;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(66, 133, 244, 0.13); }
+  .certification-card img {
+    width: 100%;
+    aspect-ratio: 1.9 / 1;
+    object-fit: contain;
+    padding: 1.25rem;
+    background: linear-gradient(180deg, #fff 0%, #f8fbff 100%); }
+
+.certification-card-body {
+  padding: 1.25rem;
+  border-top: 1px solid #f0f0f0; }
+  .certification-card-body span {
+    color: #007bff;
+    font-size: .72rem;
+    font-weight: 900;
+    letter-spacing: .08rem;
+    text-transform: uppercase; }
+  .certification-card-body h3 {
+    margin: .45rem 0 .75rem;
+    color: #000;
+    font-size: 1.15rem;
+    font-weight: 700; }
+  .certification-card-body p {
+    margin: 0;
+    color: #007bff;
+    font-size: .85rem;
+    font-weight: 700; }
+
+.recognition-heading {
+  margin: 2.5rem 0 1.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid #dfe6ee; }
+  .recognition-heading h3 {
+    margin: .45rem 0 0;
+    color: #000;
+    font-size: 1.5rem;
+    font-weight: 700; }
+
+.recognition-card {
+  padding: 1.35rem;
+  background: rgba(255, 255, 255, .82);
+  border: 1px solid #dfe6ee;
+  border-radius: 10px; }
+  .recognition-card span {
+    color: #007bff;
+    font-size: .7rem;
+    font-weight: 900;
+    letter-spacing: .08rem;
+    text-transform: uppercase; }
+  .recognition-card h4 {
+    margin: .5rem 0 .75rem;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4; }
+  .recognition-card p {
+    margin: 0;
+    font-size: .92rem; }
+  .recognition-card a {
+    font-size: .85rem;
+    font-weight: 700; }
+
+.library-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem; }
+  .library-links a {
+    font-size: .88rem;
+    font-weight: 700; }
+
+.library-more {
+  margin: 0;
+  color: #777;
+  font-size: .95rem; }
+
+@media (max-width: 575.98px) {
+  .library-card {
+    padding: 1.35rem; }
+  .library-card-header {
+    display: block; }
+  .library-runtime {
+    display: inline-block;
+    margin-top: .75rem; } }
 
 .section-1 {
   margin-top: 10rem; }
@@ -935,6 +1144,31 @@ h1, h2, h3, h4, h5,
   padding: 1.25rem;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
+
+.recommendation-section {
+  background: #f8fafc;
+  border-top: 1px solid #edf0f5; }
+
+.recommendations-link {
+  display: inline-block;
+  padding: .7rem 1rem;
+  border: 1px solid #007bff;
+  border-radius: 6px;
+  font-size: .82rem;
+  font-weight: 900;
+  text-transform: uppercase; }
+
+.featured-recommendation {
+  border-top: 4px solid #007bff;
+  box-shadow: 0 8px 24px rgba(0, 123, 255, .08); }
+
+.recommendation-focus {
+  margin: 1rem 0 0;
+  color: #007bff;
+  font-size: .76rem;
+  font-weight: 900;
+  letter-spacing: .04rem;
+  text-transform: uppercase; }
 
 .linkedin-reco-header {
   display: flex;
